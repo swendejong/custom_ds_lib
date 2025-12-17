@@ -1,0 +1,5 @@
+{
+  "directory": "/Users/swendejong/Developer/custom_ds_lib",
+  "command": "gcc -Wall -Wextra -c src/array.c -Iinclude",
+  "file": "src/array.c"
+}
