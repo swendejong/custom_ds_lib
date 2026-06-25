@@ -47,9 +47,5 @@ void da_set(DynamicArray *arr, size_t index, void *element) {
 
 size_t da_size(DynamicArray *arr) { return arr->size; }
 
-void da_free(DynamicArray *arr) {
-  if (!arr)
-    return;
-  free(arr->data);
-  free(arr);
+
 }
